@@ -25,6 +25,7 @@ CORS_ORIGIN=*
 ### 1. Clonar el repositorio
 ``` bash
 git clone https://github.com/fguadarramaherrera-ship-it/quotes.git
+
 cd quotes
 ```
 ### 2. Instalar dependencias
