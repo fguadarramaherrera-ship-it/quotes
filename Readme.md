@@ -24,7 +24,7 @@ CORS_ORIGIN=*
 ## Configuración Inicial
 ### 1. Clonar el repositorio
 ``` bash
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/fguadarramaherrera-ship-it/quotes.git
 cd quotes
 ```
 ### 2. Instalar dependencias
