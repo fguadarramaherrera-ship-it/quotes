@@ -1,0 +1,20 @@
+services:
+  quotes:
+    build: .
+    ports:
+      - "3000:3000"
+    links:
+      - mongooses
+  mongooses:
+    image: mongo
+    ports:
+      - "27017:27017"
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=admin123
+      - MONGO_INITDB_ROOT_PASSWORD=password
+    volumes:
+      - mongo-data:/data/db
+    env_file:
+      - .env
+volumes:
+  mongo-data:

@@ -1,0 +1,14 @@
+
+FROM node:18
+
+WORKDIR /home/app
+
+COPY package*.json ./
+
+RUN npm config set registry https://registry.npmjs.org/
+RUN npm ci --legacy-peer-deps
+
+COPY . .
+
+EXPOSE 3000
+CMD ["npm", "run", "dev","seed", "test"]
